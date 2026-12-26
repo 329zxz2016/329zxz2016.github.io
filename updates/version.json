@@ -1,10 +1,10 @@
 {
-  "versionCode": 2022,
-  "versionName": "1.4.5",
-  "apkUrl": "https://ghfast.top/https://github.com/329zxz2016/329zxz2016.github.io/releases/download/v1.4.5/daoban-calendar-1.4.5.apk?v=2022",
-  "sha256": "E53812663E1D32CF75ACFBE28B04DB9D37E82838752067548838D95D0F80953B",
-  "sizeBytes": 31395463,
-  "releasedAt": "2026-11-20T06:02:11.575Z",
-  "notes": "v1.4.5：紧急修复天气预报“一直提示没网络/反复重连半天才能成功”的问题（国内 CMA IPv4 节点证书过期导致握手失败，改为原生端 IPv6 优先+严格证书校验，并在不可用时自动无缝切换 Open-Meteo 备用源，更新检查亦支持镜像自动回退）；同步大幅提升视觉精致度（云雾冷调层次画布、当班实时进度条与磨砂底栏、日历快捷「今天」按钮与立体胶囊、语义色天气图标与左置建议条）。",
+  "versionCode": 2023,
+  "versionName": "1.4.6",
+  "apkUrl": "https://ghfast.top/https://github.com/329zxz2016/329zxz2016.github.io/releases/download/v1.4.6/daoban-calendar-1.4.6.apk?v=2023",
+  "sha256": "7E366F04E7CEE09236A13598709B873D78ED1E158AC37F0235DF7548678D8D13",
+  "sizeBytes": 31461131,
+  "releasedAt": "2026-12-26T15:51:33.514Z",
+  "notes": "v1.4.6：班次天气预报新增上下班前后各 2 小时通勤冗余（如 00:00-08:00 夜班覆盖今22:00-明10:00），气温区间、降水窗口与穿衣/带伞/防风建议同步覆盖通勤时段，逐小时条区分核心班次与前后 2 小时冗余；修复四班三倒「第二个休息日但过了凌晨 00:00 上夜班」时首页仍显示“今天休息、不看天气”的问题，提前提醒今夜夜班并直接展示夜班天气与倒计时。",
   "minSupportedVersionCode": 0
 }
