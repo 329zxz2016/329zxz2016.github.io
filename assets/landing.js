@@ -2,7 +2,9 @@
 // 动态读取 updates/version.json，渲染版本 / 大小 / 更新说明 / 下载地址。
       // 读取失败时降级到 latest.apk，不影响下载。
       (function () {
-        var FALLBACK_APK = 'https://ghfast.top/https://github.com/329zxz2016/329zxz2016.github.io/releases/download/v1.4.6/daoban-calendar-1.4.6.apk?v=2023';
+        var FALLBACK_APK = 'https://329zxz2016.github.io/updates/daoban-calendar-1.4.6.apk?v=2023';
+        var FALLBACK_MIRROR_APK = 'https://gh-proxy.com/https://github.com/329zxz2016/329zxz2016.github.io/releases/download/v1.4.6/daoban-calendar-1.4.6.apk?v=2023';
+        var FALLBACK_OFFICIAL_APK = 'https://github.com/329zxz2016/329zxz2016.github.io/releases/download/v1.4.6/daoban-calendar-1.4.6.apk';
 
         function byId(id) {
           return document.getElementById(id);
@@ -83,6 +85,22 @@
           }
           var download = byId('download-btn');
           if (download) download.href = apkUrl;
+
+          var mirrorBtn = byId('latest-btn');
+          if (mirrorBtn) {
+            mirrorBtn.href =
+              typeof m.mirrorApkUrl === 'string' && m.mirrorApkUrl.trim()
+                ? m.mirrorApkUrl.trim()
+                : FALLBACK_MIRROR_APK;
+          }
+
+          var officialBtn = byId('official-btn');
+          if (officialBtn) {
+            officialBtn.href =
+              typeof m.officialApkUrl === 'string' && m.officialApkUrl.trim()
+                ? m.officialApkUrl.trim()
+                : FALLBACK_OFFICIAL_APK;
+          }
 
           var shaNote = byId('sha-note');
           if (shaNote && m.sha256) {
