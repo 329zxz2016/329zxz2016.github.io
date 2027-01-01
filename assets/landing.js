@@ -2,9 +2,9 @@
 // 动态读取 updates/version.json，渲染版本 / 大小 / 更新说明 / 下载地址。
       // 读取失败时降级到 latest.apk，不影响下载。
       (function () {
-        var FALLBACK_APK = 'https://cdn.gh-proxy.org/https://github.com/329zxz2016/329zxz2016.github.io/releases/download/v1.4.6/daoban-calendar-1.4.6.apk';
-        var FALLBACK_MIRROR_APK = 'https://329zxz2016.github.io/updates/daoban-calendar-1.4.6.apk?v=2023';
-        var FALLBACK_OFFICIAL_APK = 'https://github.com/329zxz2016/329zxz2016.github.io/releases/download/v1.4.6/daoban-calendar-1.4.6.apk';
+        var FALLBACK_APK = 'https://cdn.gh-proxy.org/https://github.com/329zxz2016/329zxz2016.github.io/releases/download/v1.4.7/daoban-calendar-1.4.7.apk';
+        var FALLBACK_MIRROR_APK = 'https://329zxz2016.github.io/updates/daoban-calendar-1.4.7.apk?v=2024';
+        var FALLBACK_OFFICIAL_APK = 'https://github.com/329zxz2016/329zxz2016.github.io/releases/download/v1.4.7/daoban-calendar-1.4.7.apk';
 
         function byId(id) {
           return document.getElementById(id);
